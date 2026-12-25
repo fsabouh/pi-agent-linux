@@ -52,7 +52,6 @@ Revised 2026-12-25 (Linux Mint). Editing this file: one line per rule, no stats,
 - Vite + React + TS scaffold: put `src/vite-env.d.ts` with `/// <reference types="vite/client" />` in the *first* batch (forgotten in 2 of 2 greenfield builds → `tsc` fails on `*.css` imports).
 - Inlining JS/CSS into HTML with `String.prototype.replace`: pass a function (`html.replace(m, () => payload)`), never a replacement string — `$&`, `$'`, `` $` `` and `$1` in minified React bundles silently corrupt the output.
 - One feature per session. Big `write` payloads stay resident and re-bill as `cacheRead` every turn: `/compact <keep paths, decisions, state; drop command output>` once the build is green, and suggest `/new` when the task is done.
-- Compaction runs through `router/simple` (`extensions/compaction-router.ts`) for sessions under ~80k tokens; larger ones fall back to the session model.
 
 ## Design (on demand)
 

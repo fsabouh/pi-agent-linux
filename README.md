@@ -17,7 +17,6 @@ agents/                   8 subagent definitions
 prompts/                  3 prompt templates
 extensions/
   model-router.ts         virtual models router/auto, router/simple, router/complex
-  compaction-router.ts    run compaction through router/simple when it fits
   local-rerank/           local_rerank tool (router/simple selector)
   local-draft/            /commitmsg, /cm (router/simple drafting, clipboard)
   subagent/               subagent delegation tool (single/parallel/chain)
@@ -85,8 +84,7 @@ venv, and prints the remaining manual steps (rtk binary, model server, API keys)
 
 ## Notes
 
-- Compaction: pi uses the session model by default; `extensions/compaction-router.ts` intercepts
-  it and summarizes through `router/simple` for conversations under ~80k tokens, falling back to
-  the session model for larger ones.
+- Compaction: pi summarizes with the session model (tuned via `compaction`/`modelOverrides` in
+  settings.json).
 - Skills are not installed yet (Windows had 13 under `skills/`).
 - `/commitmsg` copies via `wl-copy` → `xclip` → `xsel`.

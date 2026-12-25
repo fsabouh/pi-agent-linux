@@ -1,0 +1,12 @@
+# secrets & local state — never commit
+auth.json
+models-store.json
+models.json.bak
+sessions/
+npm/
+git/
+bin/
+tmp/
+web-search-cache/
+index/
+*.log

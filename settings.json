@@ -1,0 +1,57 @@
+{
+  "lastChangelogVersion": "1.11.0",
+  "defaultProvider": "router",
+  "defaultModel": "auto",
+  "hideThinkingBlock": true,
+  "compaction": {
+    "enabled": true,
+    "reserveTokens": 24576,
+    "keepRecentTokens": 20000,
+    "modelOverrides": {
+      "router/auto": {
+        "reserveTokens": 24576,
+        "keepRecentTokens": 20000
+      },
+      "router/simple": {
+        "reserveTokens": 24576,
+        "keepRecentTokens": 20000
+      },
+      "router/complex": {
+        "reserveTokens": 24576,
+        "keepRecentTokens": 20000
+      },
+      "basalt/Qwen4-35B-A3B": {
+        "reserveTokens": 24576,
+        "keepRecentTokens": 20000
+      },
+      "deepseek/deepseek-flash": {
+        "reserveTokens": 65536,
+        "keepRecentTokens": 30000
+      }
+    }
+  },
+  "modelThinkingLevels": {
+    "basalt/Qwen4-35B-A3B": "low",
+    "router/auto": "low",
+    "router/simple": "low",
+    "router/complex": "high",
+    "deepseek/deepseek-flash": "high"
+  },
+  "enabledModels": [
+    "basalt/Qwen4-35B-A3B",
+    "router/auto",
+    "router/simple",
+    "router/complex",
+    "deepseek/deepseek-flash"
+  ],
+  "packages": [
+    "npm:pi-web-access",
+    "npm:pi-rtk-optimizer",
+    "npm:@dietrichgebert/ponytail",
+    "git:github.com/huggingface/oppi@v0.1.0"
+  ],
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.49.0",
+    "{\"source\":\"npm:pi-rtk-optimizer\",\"scope\":\"user\"}": "0.9.0"
+  }
+}

@@ -1,0 +1,22 @@
+# Python 3.12.10 — frozen 2026-12-21 via: uv pip freeze --python C:/AI/Beacon/tools/ocr/.venv/Scripts/python.exe
+# Recreated by bootstrap.ps1 into C:/AI/Beacon/tools/ocr/.venv
+colorama==0.4.6
+flatbuffers==26.12.11
+networkx==3.7
+numpy==2.5.5
+onnxruntime==1.32.0
+opencv-python==5.1.0.95
+packaging==26.4
+pillow==13.0.0
+protobuf==7.37.0
+psutil==7.2.2
+pyclipper==1.4.0
+pymupdf==2.2
+pymupdf-layout==2.2
+pymupdf4llm==2.2
+pyyaml==6.0.5
+rapidocr-onnxruntime==1.4.4
+shapely==2.2.0
+six==1.17.0
+tabulate==0.10.0
+tqdm==4.70.2

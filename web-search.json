@@ -1,0 +1,11 @@
+{
+  "searxngBaseUrl": "http://127.0.0.1:8888",
+  "jinaApiKey": "$JINA_API_KEY",
+  "fetchRouting": {
+    "allowRemoteHostedProviders": true
+  },
+  "allowBrowserCookies": true,
+  "browserCookies": {
+    "browser": "edge"
+  }
+}
